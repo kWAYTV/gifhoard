@@ -1,0 +1,74 @@
+Screen {
+    background: $background;
+    align: center middle;
+}
+
+.step {
+    width: 72;
+    max-width: 100%;
+    height: auto;
+    padding: 0 2;
+}
+
+.step.wide {
+    height: 1fr;
+    padding: 1 2;
+}
+
+StepHeading {
+    margin-bottom: 1;
+}
+
+Input {
+    margin-bottom: 1;
+    padding: 0 1;
+    background: $surface;
+}
+
+Input:focus {
+    background: $panel;
+}
+
+.actions {
+    height: auto;
+}
+
+.actions Button {
+    margin-right: 2;
+    min-width: 0;
+    background: $boost;
+    color: $text-muted;
+}
+
+.actions Button:hover, .actions Button:focus {
+    background: $panel-lighten-2;
+    color: $foreground;
+    text-style: none;
+}
+
+.keys {
+    margin-top: 1;
+    color: $text-disabled;
+}
+
+#status {
+    color: $text-muted;
+}
+
+#progress {
+    margin: 1 0;
+}
+
+#progress Bar > .bar--bar, #progress Bar > .bar--complete {
+    color: $foreground;
+    background: $panel;
+}
+
+#log {
+    height: 1fr;
+    background: $background;
+    border: none;
+    border-left: vkey $panel;
+    padding-left: 1;
+    scrollbar-size-vertical: 1;
+}

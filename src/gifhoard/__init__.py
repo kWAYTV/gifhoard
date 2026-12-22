@@ -1,0 +1,1 @@
+"""Discord Favourite GIFs Downloader."""
